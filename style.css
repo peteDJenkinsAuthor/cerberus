@@ -91,3 +91,11 @@ nav a.don{color:#fff;font-weight:700}
 .block:hover,footer:hover{border-color:rgba(220,20,60,.38);box-shadow:0 8px 28px rgba(0,0,0,.35),0 0 14px rgba(220,20,60,.12)}
 @media (hover:none){.card:hover{transform:none}}
 @media (prefers-reduced-motion:reduce){.card,.block,footer,.tier{transition:none}.card:hover,.tier:hover{transform:none}}
+/* Cash App green (#00D632) for money and cashtags */
+:root{--cash:#00D632}
+.tier{border-color:rgba(0,214,50,.35)}
+.tier:hover{box-shadow:0 0 22px rgba(0,214,50,.35)}
+.tier .amt{color:var(--cash)}
+.cashtag{color:var(--cash)}
+.btn.cash{background:var(--cash);color:#000}
+.btn.cash:hover{filter:brightness(1.1)}
