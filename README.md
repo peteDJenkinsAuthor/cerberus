@@ -1,6 +1,6 @@
 # Cerberus website
 
-Static site, no build step. Pages: index, downloads, manual, features, privacy, terms, security, support. Downloads links to the Cerberus_beta GitHub releases; fill in the SHA-256 and signing fingerprint on downloads.html after the first beta build. Assets: cerberus_manual.pdf (the user manual; replace it with each new edition under this exact name, the app links to it),  style.css, dog.svg (hero), bg.svg (fixed background), fonts/ (Orbitron and Manrope, SIL OFL).
+Static site, no build step. Pages: index, downloads, manual, features, privacy, terms, security, support. Downloads links to the Cerberus_beta GitHub releases; fill in the SHA-256 and signing fingerprint on downloads.html after the first beta build. Assets: cerberus_manual.pdf (the user manual; replace it with each new edition under this exact name, the app links to it),  style.css, theme.js (light/dark toggle; dark is the default, the choice is kept in the visitor's browser), dog.svg and dog-light.svg (hero art, white and black lines, red eyes), logomark-dark.svg and logomark-light.svg (navbar shield with the dog head), favicon.svg, bg.svg and bg-light.svg (fixed backgrounds), fonts/ (Orbitron and Manrope, SIL OFL).
 
 ## Publish on GitHub Pages
 1. Create a NEW PUBLIC repo named `cerberus` (keep the app source repo private).
