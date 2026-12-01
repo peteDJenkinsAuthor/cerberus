@@ -143,15 +143,25 @@ html[data-theme=light] nav a.dl:hover{color:#8f1024}
 .pflex .soon{white-space:nowrap}
 .pflex.ext .soon{font-size:.72rem;padding:5px 10px}
 @media (max-width:720px){
- .pflex{gap:8px}
- .pflex .plat{padding:14px 6px 12px}
- .pflex .plat p{display:none}
- .pflex .plat .pic{width:34px;height:34px;margin-bottom:2px}
- .pflex .pname{font-size:.8rem;letter-spacing:.01em}
- .pflex .pstat{font-size:.6rem;letter-spacing:.04em}
- .pflex .btn{font-size:.62rem;padding:7px 9px;margin-top:6px}
- .pflex .soon{font-size:.58rem;padding:4px 6px;margin-top:6px;white-space:normal}
- .pflex.ext .pname{font-size:.66rem}
- .pflex.ext .pstat{font-size:.52rem}
- .pflex.ext .soon{display:none}
+ .pflex,.pflex.ext{flex-direction:column;gap:12px}
+ .pflex>.plat{flex:none}
+ .pflex.ext .plat{padding:22px 16px 18px}
+ .pflex.ext .pname{font-size:1.02rem}
+}
+/* mobile: navbar items live in a hamburger menu */
+.burger{display:none;flex:none;width:40px;height:40px;place-items:center;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--hi);cursor:pointer;padding:0}
+.burger svg{width:22px;height:22px}
+.burger .i-x{display:none}
+header.open .burger .i-bars{display:none}
+header.open .burger .i-x{display:block}
+@media (max-width:720px){
+ header{flex-wrap:nowrap}
+ header a.brand span{display:inline}
+ .burger{display:inline-grid}
+ header nav{display:none;position:absolute;top:var(--nav);left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;padding:10px 16px 16px;background:var(--bg);background-image:linear-gradient(var(--menubg),var(--menubg));border-bottom:1px solid var(--line);box-shadow:0 14px 30px var(--shadow);max-height:calc(100vh - var(--nav));overflow-y:auto}
+ header.open nav{display:flex}
+ header.open{background:var(--bg);-webkit-backdrop-filter:none;backdrop-filter:none}
+ header nav a,header nav details.dd summary{font-size:1rem;padding:12px 12px}
+ details.dd .menu{position:static;box-shadow:none;border:0;background:transparent;padding:0 0 0 14px;min-width:0}
+ header nav .theme-toggle{margin:8px 0 0 12px}
 }

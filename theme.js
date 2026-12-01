@@ -22,6 +22,19 @@
       apply(next); put(next); label();
     });
     nav.appendChild(b); label();
+
+    /* hamburger: on narrow screens every navbar item sits behind this button */
+    var head = nav.parentNode, m = document.createElement("button");
+    m.type = "button"; m.className = "burger";
+    m.setAttribute("aria-label", "Menu"); m.setAttribute("aria-expanded", "false");
+    m.innerHTML = '<svg class="i-bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>' +
+      '<svg class="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+    function setOpen(o) { head.classList.toggle("open", o); m.setAttribute("aria-expanded", o ? "true" : "false"); }
+    m.addEventListener("click", function (e) { e.stopPropagation(); setOpen(!head.classList.contains("open")); });
+    nav.addEventListener("click", function (e) { if (e.target.closest("a")) setOpen(false); });
+    document.addEventListener("click", function (e) { if (!head.contains(e.target)) setOpen(false); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") setOpen(false); });
+    head.appendChild(m);
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
 })();
