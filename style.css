@@ -207,3 +207,5 @@ html[data-theme=light] nav a[aria-current=page]::after{background:#c4122f}
 .about .headshot{flex:none;width:96px;height:96px;border-radius:50%;display:grid;place-items:center;font:800 1.6rem Orbitron,sans-serif;color:var(--hi);background:radial-gradient(circle at 30% 30%,#3a0d16,#120507);border:2px solid #DC143C;box-shadow:0 0 18px rgba(220,20,60,.3);object-fit:cover}
 .about .role{color:var(--mut);margin:0;font-size:.95rem}
 @media (max-width:520px){.about .bio{flex-direction:column;text-align:center}}
+.about .banner{display:block;width:100%;height:auto;border-radius:12px;border:1px solid rgba(220,20,60,.25);margin:8px 0 16px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.about .role a{color:var(--acc)}
