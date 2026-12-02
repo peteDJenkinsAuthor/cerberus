@@ -72,7 +72,7 @@ details.dd .menu a{white-space:nowrap}
 @media (max-width:560px){details.dd summary{padding:5px 6px;font-size:.78rem}}
 
 /* donate */
-nav a.don{color:var(--hi);font-weight:700}
+nav a.don{color:var(--cash);font-weight:700}
 .don-hero{text-align:center;border-color:rgba(220,20,60,.5);padding:28px 24px}
 .don-hero h1{font:900 clamp(1.7rem,6.5vw,2.9rem)/1.12 Orbitron,sans-serif;letter-spacing:.05em;background:linear-gradient(180deg,#ff4d63,#a3122a);-webkit-background-clip:text;background-clip:text;color:transparent;margin:.1em 0 .6em}
 .don-hero .big{font-size:1.12rem;font-weight:700;color:var(--hi);margin:.6em 0}
@@ -182,3 +182,20 @@ footer.site .fcol a:not(.brand){display:block;color:var(--mut);text-decoration:n
 footer.site .fcol a:not(.brand):hover{color:var(--acc)}
 footer.site .fbottom{border-top:1px solid var(--line);padding:14px 16px 18px;text-align:center;font-size:.8rem}
 @media (max-width:720px){footer.site .fwrap{grid-template-columns:1fr 1fr;gap:22px 18px;padding:26px 20px 14px}footer.site .fbrand{grid-column:1/-1}}
+
+/* navbar: Donate in Cash App green like Downloads is red; the current page is underlined in red */
+nav a.don:hover{color:#3dff6e;background:rgba(0,214,50,.14)}
+html[data-theme=light] nav a.don{color:#00871f}
+html[data-theme=light] nav a.don:hover{color:#006617;background:rgba(0,135,31,.12)}
+nav a{position:relative}
+nav a[aria-current=page]{color:var(--hi)}
+nav a.dl[aria-current=page]{color:#DC143C}
+nav a.don[aria-current=page]{color:var(--cash)}
+html[data-theme=light] nav a.dl[aria-current=page]{color:#c4122f}
+html[data-theme=light] nav a.don[aria-current=page]{color:#00871f}
+nav a[aria-current=page]::after{content:"";position:absolute;left:10px;right:10px;bottom:1px;height:2px;border-radius:2px;background:#DC143C}
+html[data-theme=light] nav a[aria-current=page]::after{background:#c4122f}
+@media (max-width:720px){
+ nav a[aria-current=page]::after{left:0;right:auto;top:8px;bottom:8px;width:3px;height:auto}
+ nav a[aria-current=page]{background:rgba(220,20,60,.10)}
+}
