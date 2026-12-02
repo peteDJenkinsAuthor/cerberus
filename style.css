@@ -144,10 +144,15 @@ html[data-theme=light] nav a.dl:hover{color:#8f1024}
 .pflex.ext .soon{font-size:.72rem;padding:5px 10px}
 @media (max-width:720px){
  .pflex,.pflex.ext{flex-direction:column;gap:12px}
- .pflex>.plat{flex:none}
+ .pflex>.plat,.pflex.ext>.plat{flex:none}
  .pflex.ext .plat{padding:22px 16px 18px}
  .pflex.ext .pname{font-size:1.02rem}
 }
+/* brand icons on the platform boxes */
+img.pic{width:52px;height:52px;object-fit:contain;margin-bottom:6px}
+html[data-theme=light] img.pic{filter:drop-shadow(0 0 .6px rgba(0,0,0,.55))}
+.pflex.ext{flex-wrap:wrap}
+.pflex.ext>.plat{flex:1 1 calc(25% - 10px)}
 /* mobile: navbar items live in a hamburger menu */
 .burger{display:none;flex:none;width:40px;height:40px;place-items:center;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--hi);cursor:pointer;padding:0}
 .burger svg{width:22px;height:22px}
