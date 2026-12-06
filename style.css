@@ -215,3 +215,8 @@ footer.site .fwrap{display:grid;grid-template-columns:minmax(0,1fr) repeat(3,min
 footer.site .fbrand{max-width:360px}
 footer.site .brand img{flex:none}
 @media (max-width:720px){footer.site .fwrap{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:16px}footer.site .fbrand{grid-column:1/-1;max-width:none}}
+/* footer brand block fills its whole column */
+footer.site .fbrand,footer.site .fbrand p{max-width:none}
+footer.site .fwrap{grid-template-columns:minmax(0,1fr) repeat(3,minmax(110px,150px))}
+@media (min-width:721px){footer.site .fbrand{padding-right:clamp(16px,4vw,64px)}footer.site .fbrand p{font-size:15px;line-height:1.6}}
+@media (max-width:720px){footer.site .fwrap{grid-template-columns:repeat(3,minmax(0,1fr))}}
