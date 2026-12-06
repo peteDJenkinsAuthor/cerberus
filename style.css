@@ -229,3 +229,5 @@ footer.site .fcontact a,footer.site .fmeta a{display:inline!important;padding:0!
 
 /* Footer col 1 widened 50% (Dec 6): link columns shrink to their content, col 1 takes the rest */
 @media (min-width:721px){footer.site .fwrap{grid-template-columns:minmax(0,1fr) repeat(3,max-content);column-gap:28px;max-width:1180px;padding-left:24px;padding-right:24px}footer.site .fbrand{padding-right:0}}
+/* Subtle hover on the planned-platform boxes (Dec 6), matching .block: no movement */
+@media (hover:hover){.plat:not(.live):hover{border-color:rgba(220,20,60,.4);box-shadow:0 8px 24px var(--shadow),0 0 12px rgba(220,20,60,.12)}}
