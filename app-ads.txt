@@ -1,1 +1,10 @@
+# app-ads.txt for ghosted.technologies apps (Ladon, Cerberus)
+
+# Ownership declaration
+OWNERDOMAIN=petedjenkinsauthor.github.io
+
+# Direct ad network relationships (Format: Domain, Publisher ID, Relationship, Certification ID)
 google.com, pub-3789807894568368, DIRECT, f08c47fec0942fa0
+
+# Reseller or mediation partner relationships
+# (none yet - add lines here when a mediation partner such as Meta Audience Network gives you its line)
