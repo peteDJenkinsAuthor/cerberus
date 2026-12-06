@@ -226,3 +226,6 @@ footer.site .fbrand .fmeta{margin:10px 0 0;font-size:13px;opacity:.85}
 footer.site .fcontact{list-style:none;margin:12px 0 0;padding:0;font-size:13px;line-height:1.7}
 footer.site .fcontact li{margin:0}
 footer.site .fcontact a,footer.site .fmeta a{display:inline!important;padding:0!important}
+
+/* Footer col 1 widened 50% (Dec 6): link columns shrink to their content, col 1 takes the rest */
+@media (min-width:721px){footer.site .fwrap{grid-template-columns:minmax(0,1fr) repeat(3,max-content);column-gap:28px;max-width:1180px;padding-left:24px;padding-right:24px}footer.site .fbrand{padding-right:0}}
