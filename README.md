@@ -1,6 +1,12 @@
 # Cerberus website
 
-Static site, no build step. Pages: index, downloads, manual, features, privacy, terms, security, support. Downloads links to the Cerberus_beta GitHub releases; fill in the SHA-256 and signing fingerprint on downloads.html after the first beta build. Assets: cerberus_manual.pdf (the user manual; replace it with each new edition under this exact name, the app links to it),  style.css, theme.js (light/dark toggle; dark is the default, the choice is kept in the visitor's browser), dog.svg and dog-light.svg (hero art, white and black lines, red eyes), logomark-dark.svg and logomark-light.svg (navbar shield with the dog head), favicon.svg, bg.svg and bg-light.svg (fixed backgrounds), fonts/ (Orbitron and Manrope, SIL OFL).
+Static site served by GitHub Pages from `main`. All downloads are in `downloads/`, so nobody has to visit GitHub.
+
+- **New app version:** put the file in `downloads/`, delete the old one, change its name and version in the pages, then run `python3 tools/build.py`. It stamps every download button and hash with the real size and SHA-256. `dl.js` shows the percentage in the button and refuses a file that doesn't match.
+- **Manual:** `manual.html` is the only copy of the text; `manual.js` adds the device switch, search, tour and checklist. After editing, run `node tools/make-manual-pdf.js` to rebuild `cerberus_manual.pdf` (the app links to that exact name), then `tools/build.py` again.
+- `cerberus_windows_guide.pdf` is the Windows-only edition of the same text, made by the same script.
+- `img/app-*.webp` are real screens from Cerberus for Linux with sample items, 510 x 870. The tour's tap areas in `manual.js` are measured on them.
+- `style.css`, `theme.js` (light/dark), `dog*.svg`, `logomark-*.svg`, `favicon.svg`, `fonts/` (SIL OFL).
 
 ## Publish on GitHub Pages
 1. Create a NEW PUBLIC repo named `cerberus` (keep the app source repo private).
